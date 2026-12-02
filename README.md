@@ -1,5 +1,4 @@
 # Proyecto-Web-Java
-Hecho por: Maily Hoyos, José Hernández y David Garcés
 
 ¡Hola! Mucho gusto, mi nombre es David Alfonso Garces Castillo, soy aprendiz en formacion del Complejo Tecnologico para la Gestion Agroempresarial - SENA,  y este en un pequeño proyecto/actividad que hicimos mis compañeros Jose Hernandez y Maily Hoyos, juntos.
 
